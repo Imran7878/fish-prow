@@ -1,0 +1,35 @@
+================================
+HTML File: facebook.html
+IP: ::1
+Username: kali
+Password: kali
+================================
+
+================================
+HTML File: facebook.html
+IP: ::1
+Username: admin
+Password: admin787898
+================================
+
+================================
+HTML File: facebook.html
+IP: ::1
+Username: admin
+Password: admin787898
+================================
+
+================================
+HTML File: google.html
+IP: ::1
+Username: admin
+Password: admin787898
+================================
+
+================================
+HTML File: instagram.html
+IP: ::1
+Username: admin
+Password: admin787898
+================================
+
